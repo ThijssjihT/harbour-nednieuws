@@ -340,6 +340,7 @@ Page {
                     wrapMode: Text.WordWrap
                     //Open urls in browser
                     onLinkActivated: Qt.openUrlExternally(link)
+                    linkColor: Theme.highlightColor
                 }
             }
         }
