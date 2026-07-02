@@ -33,11 +33,12 @@ ListItem {
 
         Label {
             id: containerTitle
-            width: parent.width - containerImage.width - Theme.paddingLarge
             height: parent.height
             anchors {
                 left: containerImage.right
                 leftMargin: Theme.paddingLarge
+                right: parent.right
+                rightMargin: Theme.paddingMedium
             }
 
             text: title
