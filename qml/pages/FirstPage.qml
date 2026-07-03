@@ -246,6 +246,15 @@ Page {
 
     Page {
         id: mainPage
+        /**********************************
+        /
+        /   I commented out this bit
+        /   I couldn't find a reason why this code exists.
+        /   For very tall screens, it causes a bug while rotating
+        /   while everything works when the code is commented out.
+        /   I'm leaving this in because I don't know why this code
+        /   is here to begin with.
+        /   Please delete if this is very old and useless code.
 
         // For some reason screen rotations are not detected in the ArticleDelegate
         // So we use explicitly updating cellWidth as a bad hack
@@ -259,6 +268,7 @@ Page {
                 listView.cellWidth = mainPage.width
             }
         }
+        */
 
         SilicaGridView {
             id: listView
