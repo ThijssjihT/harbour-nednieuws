@@ -247,19 +247,6 @@ Page {
     Page {
         id: mainPage
 
-        // For some reason screen rotations are not detected in the ArticleDelegate
-        // So we use explicitly updating cellWidth as a bad hack
-        // And article Grid layout on devices with screenRatio < 2 gives issues,
-        // so we stay at 1 column there
-        onOrientationChanged: {
-            if (isLandscape && screenRatio >= 2) {
-                listView.cellWidth = mainPage.width / 2
-            }
-            if (isPortrait && screenRatio >= 2) {
-                listView.cellWidth = mainPage.width
-            }
-        }
-
         SilicaGridView {
             id: listView
             anchors.fill: parent
