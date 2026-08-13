@@ -2,7 +2,7 @@
 Type=Application
 X-Nemo-Application-Type=silica-qt5
 Icon=harbour-nednieuws
-Exec=sailfish-qml harbour-nednieuws
+Exec=harbour-nednieuws
 Name=NedNieuws
 
 [X-Sailjail]
