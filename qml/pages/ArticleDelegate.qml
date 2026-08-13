@@ -44,7 +44,6 @@ ListItem {
             text: title
             font.pixelSize: Theme.fontSizeExtraSmall * 1.1
             wrapMode: Text.WordWrap
-            truncationMode: TruncationMode.Fade
         }
     }
 
